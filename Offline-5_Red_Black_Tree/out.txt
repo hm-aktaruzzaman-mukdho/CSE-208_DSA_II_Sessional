@@ -1,0 +1,47 @@
+unsuccessfull
+yes
+10Thors
+(10_Thors)
+34Canute
+(10_Thors(,34_Canute))
+43Olaf
+(34_Canute(10_Thors,43_Olaf))
+15Einer
+(34_Canute(10_Thors(,15_Einer),43_Olaf))
+40Olmar
+(34_Canute(10_Thors(,15_Einer),43_Olaf(40_Olmar,)))
+45 not found
+53Floki
+(34_Canute(10_Thors(,15_Einer),43_Olaf(40_Olmar,53_Floki)))
+6
+90Thorfinn
+(34_Canute(10_Thors(,15_Einer),43_Olaf(40_Olmar,53_Floki(,90_Thorfinn))))
+12Snake
+(34_Canute(12_Snake(10_Thors,15_Einer),43_Olaf(40_Olmar,53_Floki(,90_Thorfinn))))
+78Askeladd
+(34_Canute(12_Snake(10_Thors,15_Einer),43_Olaf(40_Olmar,78_Askeladd(53_Floki,90_Thorfinn))))
+40 found
+(34_Canute(12_Snake(10_Thors,15_Einer),78_Askeladd(43_Olaf(,53_Floki),90_Thorfinn)))
+40 not found
+40 not found
+(34_Canute(12_Snake(10_Thors,15_Einer),53_Floki(43_Olaf,90_Thorfinn)))
+78 not found
+7
+(34_Canute(10_Thors(,15_Einer),53_Floki(43_Olaf,90_Thorfinn)))
+12 not found
+(34_Canute(10_Thors(,15_Einer),53_Floki(,90_Thorfinn)))
+43 not found
+no
+56 not found
+15Ymir
+(34_Canute(10_Thors(,15_Ymir),53_Floki(,90_Thorfinn)))
+10_Thors
+15_Ymir
+34_Canute
+53_Floki
+90_Thorfinn
+successful
+0
+90 not found
+90 not found
+Wrong Input

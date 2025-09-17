@@ -1,0 +1,2 @@
+Critical Edge:[ 0 1 ]
+Pseudo-critical Edge[ 2 3 4 5 ]
