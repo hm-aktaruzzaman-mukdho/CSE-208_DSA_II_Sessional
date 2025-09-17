@@ -41,7 +41,7 @@ This repository contains solutions, code, and resources for the CSE-208 Data Str
 
 ## Author
 - Student ID: 2105064
-- CSE-208, Level 2 Term 1
+- H.M. Aktaruzzaman Mukdho. CSE-208, Level 2 Term 1
 
 ---
 
